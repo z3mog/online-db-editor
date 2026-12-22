@@ -131,7 +131,7 @@ id: 'test'
 ```
 
 
-Made by [z3mog](https://discord.gg/PY5PKfk)
+Made by [Zemog](https://discord.gg/PY5PKfk)
 -------------------
 
 \ ゜o゜)ノ
