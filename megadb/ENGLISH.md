@@ -153,7 +153,7 @@ id: 'test'
 ```
 
 
-Hecho por [Esponjosin](https://discord.gg/PY5PKfk)
+Hecho por [z3mog](https://discord.gg/PY5PKfk)
 -------------------
 
 \ ゜o゜)ノ

@@ -15,19 +15,19 @@ On the back-end,
 Quick DB
 ------------
 
-[Spanish](https://github.com/esponjosin/online-db-editor/tree/master/quick-db/SPANISH.md)
+[Spanish](https://github.com/z3mog/online-db-editor/tree/master/quick-db/SPANISH.md)
 
-[English](https://github.com/esponjosin/online-db-editor/tree/master/quick-db/ENGLISH.md)
+[English](https://github.com/z3mog/online-db-editor/tree/master/quick-db/ENGLISH.md)
 
 MegaDB
 ------------
 
-[Spanish](https://github.com/esponjosin/online-db-editor/tree/master/quick-db/SPANISH.md)
+[Spanish](https://github.com/z3mog/online-db-editor/tree/master/quick-db/SPANISH.md)
 
-[English](https://github.com/esponjosin/online-db-editor/tree/master/quick-db/ENGLISH.md)
+[English](https://github.com/z3mog/online-db-editor/tree/master/quick-db/ENGLISH.md)
 
 
-Made by [Esponjosin](https://discord.gg/PY5PKfk)
+Made by [z3mog](https://discord.gg/PY5PKfk)
 -------------------
 
 \ ゜o゜)ノ
